@@ -1,15 +1,12 @@
 {
-  "build": 1,
-  "version": "1.0.0",
-  "apk": "https://github.com/eKrushna/apkreleases/releases/download/kyvo-v1.0.0/kyvo-client-arm64.apk",
-  "sha256": "7ddb7ff65393d6b4ca9443a266443fd18cba246ae8d66358763ed719647bf16e",
-  "size": 95003000,
+  "build": 2,
+  "version": "1.0.1",
+  "apk": "https://github.com/eKrushna/apkreleases/releases/download/kyvo-v1.0.1/kyvo-client-arm64.apk",
+  "sha256": "3894e26c66f4512d2f2bd05b973f5aa8f64a44d5ded4c8fec9bfb4901039e8a0",
+  "size": 95052780,
   "notes": [
-    "Kyvo now updates itself: new versions appear in the app with what changed, and install from inside Kyvo",
-    "Settings › Updates › Check for updates looks for a newer Kyvo on the release page",
-    "Crash reports are now off unless you turn them on in Settings › Privacy",
-    "Message times follow your phone's 12- or 24-hour clock",
-    "Fixes and smaller improvements"
+    "Added protection against reverse-engineering tools (Frida, objection and similar)",
+    "Smaller fixes and improvements"
   ],
   "minBuild": 0,
   "date": "2026-12-18"
