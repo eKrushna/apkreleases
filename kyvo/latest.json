@@ -1,0 +1,16 @@
+{
+  "build": 9,
+  "version": "1.0.8",
+  "apk": "https://github.com/eKrushna/apkreleases/releases/download/kyvo-v1.0.8/kyvo-client-arm64.apk",
+  "sha256": "083c0325bdba8be59ee707d198bd40e5fd2617f93945a118a528e2f58f814436",
+  "size": 95003000,
+  "notes": [
+    "Kyvo now updates itself: new versions appear in the app with what changed, and install from inside Kyvo",
+    "Settings › Updates › Check for updates looks for a newer Kyvo on the release page",
+    "Crash reports are now off unless you turn them on in Settings › Privacy",
+    "Message times follow your phone's 12- or 24-hour clock",
+    "Fixes and smaller improvements"
+  ],
+  "minBuild": 0,
+  "date": "2026-12-18"
+}
