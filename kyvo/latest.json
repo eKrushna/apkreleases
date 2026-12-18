@@ -1,8 +1,8 @@
 {
-  "build": 9,
-  "version": "1.0.8",
-  "apk": "https://github.com/eKrushna/apkreleases/releases/download/kyvo-v1.0.8/kyvo-client-arm64.apk",
-  "sha256": "083c0325bdba8be59ee707d198bd40e5fd2617f93945a118a528e2f58f814436",
+  "build": 1,
+  "version": "1.0.0",
+  "apk": "https://github.com/eKrushna/apkreleases/releases/download/kyvo-v1.0.0/kyvo-client-arm64.apk",
+  "sha256": "7ddb7ff65393d6b4ca9443a266443fd18cba246ae8d66358763ed719647bf16e",
   "size": 95003000,
   "notes": [
     "Kyvo now updates itself: new versions appear in the app with what changed, and install from inside Kyvo",
