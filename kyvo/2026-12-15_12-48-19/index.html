@@ -77,22 +77,38 @@
       color: var(--muted);
       line-height: 1.45;
     }
+    .whats-new { margin: 18px 0 6px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; }
+    .whats-new h2 { margin: 0 0 8px; font-size: 0.95rem; }
+    .whats-new ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.88rem; line-height: 1.5; }
   </style>
 </head>
 <body>
   <div class="container">
     <h1>Kyvo Android Builds</h1>
-    <p class="meta">arm64-v8a Release &middot; 2026-12-15 12:48:19</p>
+    <p class="meta">Version 1.0.8 &middot; arm64-v8a &middot; 2026-12-18</p>
 
-    <a class="btn" href="https://github.com/eKrushna/apkreleases/releases/download/kyvo-2026-12-15_12-48-19/kyvo-client-arm64.apk">
+    <a class="btn" href="https://github.com/eKrushna/apkreleases/releases/download/kyvo-v1.0.8/kyvo-client-arm64.apk">
       Download Kyvo Client
-      <span class="sub">kyvo-client-arm64.apk &middot; 90.5 MB</span>
+      <span class="sub">kyvo-client-arm64.apk &middot; 90.6 MB</span>
     </a>
 
     <a class="btn secondary" href="https://github.com/eKrushna/apkreleases/releases/download/kyvo-2026-12-15_12-48-19/kyvo-admin-arm64.apk">
       Download Kyvo Admin
       <span class="sub">kyvo-admin-arm64.apk &middot; 18.5 MB</span>
     </a>
+
+    <!-- whats-new -->
+    <section class="whats-new">
+      <h2>What's new in 1.0.8</h2>
+      <ul>
+        <li>Kyvo now updates itself: new versions appear in the app with what changed, and install from inside Kyvo</li>
+        <li>Settings › Updates › Check for updates looks for a newer Kyvo on the release page</li>
+        <li>Crash reports are now off unless you turn them on in Settings › Privacy</li>
+        <li>Message times follow your phone's 12- or 24-hour clock</li>
+        <li>Fixes and smaller improvements</li>
+      </ul>
+    </section>
+    <!-- /whats-new -->
 
     <p class="note">
       After downloading, tap the APK notification or open it in your Downloads folder to install. If prompted by Android, allow installing from your browser.
